@@ -14,4 +14,4 @@
 **Burp Suite Scanner** автоматически детектит такие уязвимости.
 Расширение **Web Cache Deception Scanner**. Специализированный инструмент для поиска некоторых конфигураций веб-кэша.
 
-##### [Lab 1: Path mapping](WebCache/Labs/Lab%201.%20Exploiting%20path%20mapping%20for%20web%20cache%20deception.md)
+##### [Lab 1: Path mapping](Lab%201.%20Exploiting%20path%20mapping%20for%20web%20cache%20deception.md)

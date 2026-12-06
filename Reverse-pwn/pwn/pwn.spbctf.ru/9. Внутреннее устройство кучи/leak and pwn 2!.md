@@ -189,6 +189,6 @@ io.interactive()
 ```
 
 Запуск:
-![](../../../../{6B173E7A-E3CC-4D0F-89DE-9B97D08FA072}.png)
+![]({6B173E7A-E3CC-4D0F-89DE-9B97D08FA072}.png)
 
 Ответ: `spbctf{mic_check_dblfree!ripplestripe}`

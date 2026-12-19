@@ -43,9 +43,9 @@ void __fastcall main(int argc, const char **argv, const char **envp)
 
   a_1 = malloc(0x40u);                          // Подмена адреса у b
   read_n(a_1, 0x40);
-  b_1 = malloc(0x40u);                          // Замена __free_hook на system
+  b_1 = malloc(0x40u);                          
   read_n(b_1, 0x40);
-  c_1 = malloc(0x40u);
+  c_1 = malloc(0x40u);                          // Замена __free_hook на system
   read_n(c_1, 0x40);
   puts("Ok, bye!");
   free(a);
